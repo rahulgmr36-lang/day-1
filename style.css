@@ -1,0 +1,26 @@
+h3{
+    color: brown;
+    
+}
+h1{
+    color: black;
+
+}
+#hobby{
+    color: chocolate;
+}
+.list{
+color: black;
+font-size: smaller;
+}
+h5{
+color: blueviolet;
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    background-color: rgb(12, 8, 1);
+    padding: 10px 0;
+    gap: 40px;
+}
